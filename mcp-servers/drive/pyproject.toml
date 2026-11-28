@@ -2,7 +2,7 @@
 name = "mcp-workspace-drive"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ['mcp-workspace-common', 'openpyxl>=3.1', 'python-pptx>=1.0', 'reportlab>=4.3']
+dependencies = ['mcp-workspace-common', 'openpyxl>=3.1', 'python-pptx>=1.0', 'reportlab>=5.1.2']
 
 [build-system]
 requires = ["hatchling>=1.33.0"]
